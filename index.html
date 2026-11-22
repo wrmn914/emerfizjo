@@ -674,7 +674,7 @@
                     </button>
                     <button id="navBankBtn" class="nav-btn" onclick="showSection('bank')">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
-                        <span id="navBankSpan">Baza Pytań (413)</span>
+                        <span id="navBankSpan">Baza Pytań (429)</span>
                     </button>
                     <button class="theme-toggle" onclick="toggleTheme()" title="Przełącz motyw">🌙</button>
                 </div>
@@ -718,7 +718,7 @@
                     <div class="subject-icon">🦋</div>
                     <div class="subject-title">Fizjologia zaliczenie 3</div>
                     <div class="subject-desc">Układ dokrewny i gospodarka wapniowo-fosforanowa: tarczyca (T3, T4, TSH, kalcytonina), przytarczyce (PTH), witamina D oraz wewnątrzwydzielnicza część trzustki (insulina, glukagon).</div>
-                    <span class="subject-badge">50 Pytań • I Rok Fizjoterapii</span>
+                    <span class="subject-badge">66 Pytań • I Rok Fizjoterapii</span>
                 </div>
 
                 <div class="subject-card" id="subjCardFizjo3Awaryjne" onclick="selectSubject('fizjo3_awaryjne')">
@@ -871,7 +871,7 @@
                 <div style="margin-bottom: 1rem; display: flex; gap: 10px; flex-wrap: wrap;">
                     <button class="btn btn-secondary" id="flashSubjFizjo" onclick="setFlashSubject('fizjo')">Fizjologia (50)</button>
                     <button class="btn btn-secondary" id="flashSubjFizjo2" onclick="setFlashSubject('fizjo2')">Fizjologia Zaliczenie 2 (68)</button>
-                    <button class="btn btn-secondary" id="flashSubjFizjo3" onclick="setFlashSubject('fizjo3')">Fizjologia zaliczenie 3 (50)</button>
+                    <button class="btn btn-secondary" id="flashSubjFizjo3" onclick="setFlashSubject('fizjo3')">Fizjologia zaliczenie 3 (66)</button>
                     <button class="btn btn-secondary" id="flashSubjFizjo3Awaryjne" onclick="setFlashSubject('fizjo3_awaryjne')">Fizjologia zaliczenie 3 (awaryjne) (50)</button>
                     <button class="btn btn-secondary" id="flashSubjBM" onclick="setFlashSubject('bm')">Biologia Medyczna (75)</button>
                     <button class="btn btn-secondary" id="flashSubjBRC" onclick="setFlashSubject('brc')">Biol. Rozwój Człowieka (75)</button>
@@ -911,10 +911,10 @@
                 </div>
 
                 <div style="margin-bottom: 1rem; display: flex; gap: 10px; flex-wrap: wrap;">
-                    <button class="btn btn-secondary" id="bankSubjAll" onclick="setBankFilter('all')">Wszystkie Przedmioty (413)</button>
+                    <button class="btn btn-secondary" id="bankSubjAll" onclick="setBankFilter('all')">Wszystkie Przedmioty (429)</button>
                     <button class="btn btn-secondary" id="bankSubjFizjo" onclick="setBankFilter('fizjo')">Fizjologia (50)</button>
                     <button class="btn btn-secondary" id="bankSubjFizjo2" onclick="setBankFilter('fizjo2')">Fizjologia Zaliczenie 2 (68)</button>
-                    <button class="btn btn-secondary" id="bankSubjFizjo3" onclick="setBankFilter('fizjo3')">Fizjologia zaliczenie 3 (50)</button>
+                    <button class="btn btn-secondary" id="bankSubjFizjo3" onclick="setBankFilter('fizjo3')">Fizjologia zaliczenie 3 (66)</button>
                     <button class="btn btn-secondary" id="bankSubjFizjo3Awaryjne" onclick="setBankFilter('fizjo3_awaryjne')">Fizjologia zaliczenie 3 (awaryjne) (50)</button>
                     <button class="btn btn-secondary" id="bankSubjBM" onclick="setBankFilter('bm')">Biologia Medyczna (75)</button>
                     <button class="btn btn-secondary" id="bankSubjBRC" onclick="setBankFilter('brc')">Biol. Rozwój Człowieka (75)</button>
@@ -991,7 +991,7 @@
             {"subject": "fizjo3_awaryjne", "cat": "Receptory i Mechanizm Działania", "q": "Jakie dwie podstawowe role pełnią receptory hormonalne w komórkach docelowych?", "opts": ["Wykazują wysoką swoistość wiązania oraz przekazują dalej informację w komórce", "Syntetyzują hormony białkowe oraz magazynują je w ziarnistościach", "Rozkładają nadmiar hormonów we krwi oraz usuwają je przez nerki", "Transportują hormony steroidowe z przysadki do gruczołów obwodowych"], "corr": 0, "exp": "Receptory hormonalne są wysoce swoiste (rozpoznają konkretny hormon) oraz odpowiadają za przekazanie dalej informacji wewnątrz komórki docelowej."},
             {"subject": "fizjo3_awaryjne", "cat": "Podstawy Regulacji Dokrewnej", "q": "Dlaczego gruczoły dokrewne określane są jako gruczoły wewnętrznego wydzielania?", "opts": ["Ponieważ wydzielają produkowane hormony bezpośrednio do krwi", "Ponieważ posiadają przewody wyprowadzające na powierzchnię skóry", "Ponieważ występują wyłącznie wewnątrz jamy czaszki i klatki piersiowej", "Ponieważ ich wydzielina trafia bezpośrednio do światła przewodu pokarmowego"], "corr": 0, "exp": "Gruczoł dokrewny (wewnętrznego wydzielania) nie posiada przewodów wyprowadzających i wydziela hormony bezpośrednio do krwi."},
             // ========================================================
-            // PRZEDMIOT 6: FIZJOLOGIA ZALICZENIE 3 (50 PYTAŃ)
+            // PRZEDMIOT 6: FIZJOLOGIA ZALICZENIE 3 (66 PYTAŃ)
             // ========================================================
             {
                 subject: "fizjo3",
@@ -1392,6 +1392,134 @@
                 opts: ["Sekretyna", "Somatostatyna", "Leptyna", "Kalcytonina"],
                 corr: 0,
                 exp: "Poza glukozą wydzielanie insuliny zwiększają: glukagon, sekretyna, acetylocholina oraz hormony zwiększające insulinooporność (GH, kortyzol, T3/T4, katecholaminy)."
+            },
+            {
+                subject: "fizjo3",
+                cat: "Tarczyca – Synteza i Transport",
+                q: "Na czym polega pierwszy etap syntezy hormonów tarczycy w tyreocytach, czyli wychwyt jodu?",
+                opts: ["Na enzymatycznym rozkładzie tyreoglobuliny w lizosomach", "Na aktywnym transporcie i gromadzeniu jonów jodkowych w tyreocytach", "Na utlenianiu jodu i wiązaniu go z resztami tyrozynowymi białka", "Na biernej dyfuzji cząsteczek jodu bezpośrednio do światła naczyń"],
+                corr: 1,
+                exp: "Pierwszy etap syntezy hormonów tarczycy (wychwyt jodu) polega na aktywnym transporcie i gromadzeniu jonów jodkowych w tyreocytach, co wymaga odpowiedniej podaży jodu w diecie."
+            },
+            {
+                subject: "fizjo3",
+                cat: "Tarczyca – Synteza i Transport",
+                q: "Jakie związki powstają podczas drugiego etapu syntezy hormonów tarczycy (utleniania i jodowania)?",
+                opts: ["Wolne frakcje hormonów T3 oraz T4 uwalniane do krwioobiegu", "Transtyretyna (TTR) oraz albumina wiążąca tyroksynę (TBA)", "Monojodotyrozyna (MIT) oraz dijodotyrozyna (DIT) w tyreoglobulinie", "Hormon tyreotropowy (TSH) oraz hormony naczynioruchowe"],
+                corr: 2,
+                exp: "Podczas etapu utleniania i jodowania jod przyłącza się do reszt tyrozynowych w tyreoglobulinie, tworząc monojodotyrozynę (MIT) oraz dijodotyrozynę (DIT)."
+            },
+            {
+                subject: "fizjo3",
+                cat: "Tarczyca – Synteza i Transport",
+                q: "Co dokładnie zachodzi podczas etapu proteolizy w tyreocytach?",
+                opts: ["Aktywne gromadzenie jonów jodkowych przy udziale jodu z diety", "Przyłączanie utlenionego jodu do reszt tyrozynowych w tyreoglobulinie", "Enzymatyczny rozkład tyreoglobuliny w lizosomach i uwolnienie T3, T4, MIT i DIT", "Wiązanie krążących hormonów tarczycy z albuminą w osoczu krwi"],
+                corr: 2,
+                exp: "Proteoliza to enzymatyczny rozkład tyreoglobuliny w lizosomach tyreocytów, prowadzący do uwolnienia do krwi wolnych form T3 i T4 oraz cząsteczek MIT i DIT."
+            },
+            {
+                subject: "fizjo3",
+                cat: "Tarczyca – Synteza i Transport",
+                q: "Jaki procentowy udział w wiązaniu hormonów tarczycy we krwi mają transtyretyna (TTR) oraz albumina wiążąca tyroksynę (TBA)?",
+                opts: ["Transtyretyna (TTR) wiąże 10%, natomiast albumina (TBA) wiąże 30%", "Transtyretyna (TTR) wiąże 30%, natomiast albumina (TBA) wiąże 10%", "Oba białka wiążą po 30% krążących we krwi hormonów tarczycy", "Transtyretyna (TTR) wiąże 40%, natomiast albumina (TBA) wiąże 20%"],
+                corr: 1,
+                exp: "Globulina wiążąca tyroksynę (TBG) wiąże 60% hormonów tarczycy, transtyretyna (TTR / prealbumina) wiąże 30%, a albumina wiążąca tyroksynę (TBA) – 10%."
+            },
+            {
+                subject: "fizjo3",
+                cat: "Tarczyca – Regulacja i Działanie",
+                q: "Który narząd wydziela hormon tyreotropowy (TSH)?",
+                opts: ["Tylny płat przysadki mózgowej", "Podwzgórze w obrębie międzymózgowia", "Przedni płat przysadki mózgowej", "Komórki okołopęcherzykowe C tarczycy"],
+                corr: 2,
+                exp: "Hormon tyreotropowy (TSH) jest syntetyzowany i wydzielany przez przedni płat przysadki mózgowej."
+            },
+            {
+                subject: "fizjo3",
+                cat: "Tarczyca – Regulacja i Działanie",
+                q: "Który zestaw czynników ZWIĘKSZA wydzielanie hormonu tyreotropowego (TSH)?",
+                opts: ["Zimno, sen oraz hormony naczynioruchowe (np. wazopresyna, adrenalina)", "Ciepło, stres (ostry lub przewlekły) oraz wzrost stężenia fT3 i fT4", "Zimno, ostry stres oraz długotrwały wzrost temperatury otoczenia", "Sen, wzrost stężenia wolnych fT3 i fT4 oraz hormony naczynioruchowe"],
+                corr: 0,
+                exp: "Wydzielanie TSH zwiększają m.in. TRH, zimno, sen (rytm dobowy), długotrwałe stany emocjonalne oraz hormony naczynioruchowe (np. wazopresyna, adrenalina)."
+            },
+            {
+                subject: "fizjo3",
+                cat: "Tarczyca – Regulacja i Działanie",
+                q: "Które czynniki HAMUJĄ wydzielanie hormonu tyreotropowego (TSH)?",
+                opts: ["Niska temperatura otoczenia, sen oraz adrenalina i wazopresyna", "Wzrost stężenia wolnych fT3 i fT4, ciepło oraz stres (ostry lub przewlekły)", "Fizjologiczny rytm dobowy (sen), zimno oraz spadek stężenia fT3", "Hormony naczynioruchowe, niska temperatura oraz przewlekły stres"],
+                corr: 1,
+                exp: "Wydzielanie TSH hamują m.in. wzrost stężenia wolnych fT3 i fT4 (ujemne sprzężenie zwrotne), ciepło, ostry lub przewlekły stres oraz skrajne zmiany podaży jodu."
+            },
+            {
+                subject: "fizjo3",
+                cat: "Tarczyca – Regulacja i Działanie",
+                q: "W jaki sposób wzrost temperatury wpływa na hamowanie wydzielania TSH?",
+                opts: ["Poprzez nagły spadek temperatury krwi dopływającej do przysadki", "Poprzez długotrwały wzrost temp. otoczenia lub nieznaczny wzrost temp. krwi w podwzgórzu", "Poprzez bezpośrednie zahamowanie proteolizy tyreoglobuliny w lizosomach", "Poprzez gwałtowne obniżenie stężenia albuminy wiążącej tyroksynę (TBA)"],
+                corr: 1,
+                exp: "Hamowanie wydzielania TSH przez ciepło zachodzi na skutek długotrwałego wzrostu temperatury otoczenia lub nieznacznego wzrostu temperatury krwi dopływającej do podwzgórza."
+            },
+            {
+                subject: "fizjo3",
+                cat: "Tarczyca – Regulacja i Działanie",
+                q: "Które z poniższych działań należy do ogólnych efektów fizjologicznych hormonów T3 i T4?",
+                opts: ["Hamowanie erytropoezy oraz obniżanie podstawowego stężenia insuliny", "Prawidłowy wzrost kośćca, dojrzewanie tkanek oraz funkcja układu nerwowego i krążenia", "Hamowanie dojrzewania układu kostnego w okresie życia płodowego", "Zmniejszanie reabsorpcji jonów wapnia i fosforanów w kanalikach nerkowych"],
+                corr: 1,
+                exp: "Hormony tarczycy T3 i T4 warunkują prawidłowy wzrost kośćca, dojrzewanie tkanek oraz prawidłową czynność układu nerwowego i układu krążenia."
+            },
+            {
+                subject: "fizjo3",
+                cat: "Tarczyca – Regulacja i Działanie",
+                q: "Jakie efekty fizjologiczne wywołują hormony T3 i T4 w okresie płodowym zgodnie z notatką?",
+                opts: ["Hamują wzrost kośćca oraz obniżają aktywność układu krwiotwórczego", "Stymulują wzrost układu kostnego, pobudzają erytropoezę i zwiększają stężenie insuliny", "Zmniejszają stężenie insuliny oraz hamują dojrzewanie tkanek obwodowych", "Pobudzają wydzielanie kalcytoniny i hamują rozwój układu krążenia"],
+                corr: 1,
+                exp: "W okresie płodowym hormony tarczycy T3 i T4 stymulują rozwój ośrodkowego układu nerwowego, wzrost i dojrzewanie układu kostnego, pobudzają erytropoezę oraz zwiększają stężenie insuliny."
+            },
+            {
+                subject: "fizjo3",
+                cat: "Gospodarka Wapniowo-Fosforanowa",
+                q: "Gdzie syntetyzowane są kolejno: parathormon (PTH), kalcytonina (CT) oraz witamina D₃ / kalcytriol?",
+                opts: ["PTH: tarczyca (komórki C); CT: przytarczyce (komórki główne); kalcytriol: wątroba → nerki", "PTH: przytarczyce (komórki główne); CT: tarczyca (komórki C); kalcytriol: naskórek → wątroba → nerki", "PTH: przytarczyce (komórki C); CT: tarczyca (komórki główne); kalcytriol: naskórek → nerki", "PTH: przedni płat przysadki; CT: tarczyca (tyreocyty); kalcytriol: naskórek → wątroba → jelita"],
+                corr: 1,
+                exp: "PTH powstaje w komórkach głównych przytarczyc, kalcytonina (CT) w komórkach okołopęcherzykowych C tarczycy, natomiast witamina D₃ (kalcytriol) ulega kolejnym etapom syntezy w naskórku, wątrobie i nerkach."
+            },
+            {
+                subject: "fizjo3",
+                cat: "Witamina D",
+                q: "Jaki wpływ wywiera aktywna witamina D₃ (kalcytriol) na stężenie jonów Ca²⁺ oraz PO₄³⁻ w osoczu?",
+                opts: ["Zwiększa stężenie Ca²⁺ w osoczu, natomiast zmniejsza stężenie PO₄³⁻", "Zmniejsza stężenie zarówno jonów Ca²⁺, jak i jonów PO₄³⁻ w osoczu", "Zwiększa stężenie zarówno jonów Ca²⁺, jak i jonów PO₄³⁻ w osoczu", "Zmniejsza stężenie Ca²⁺ w osoczu, natomiast zwiększa stężenie PO₄³⁻"],
+                corr: 2,
+                exp: "Kalcytriol (1,25(OH)₂D₃) zwiększa w osoczu stężenie zarówno jonów wapnia (Ca²⁺), jak i jonów fosforanowych (PO₄³⁻)."
+            },
+            {
+                subject: "fizjo3",
+                cat: "Witamina D",
+                q: "Na czym polega działanie aktywnej witaminy D₃ (kalcytriolu) w obrębie nerek oraz jelit?",
+                opts: ["W nerkach zwiększa reabsorpcję Ca²⁺ i PO₄³⁻, a w jelitach zwiększa ich aktywne wchłanianie", "W nerkach hamuje reabsorpcję Ca²⁺, a w jelitach pobudza wyłącznie wchłanianie PO₄³⁻", "W nerkach nasila wydalanie Ca²⁺ i PO₄³⁻, a w jelitach hamuje ich transport aktywny", "W nerkach działa wyłącznie pośrednio przez PTH, a w jelitach zwiększa wchłanianie Ca²⁺"],
+                corr: 0,
+                exp: "Kalcytriol w nerkach zwiększa reabsorpcję zwrotną Ca²⁺ i PO₄³⁻, natomiast w jelitach nasila aktywne wchłanianie obu tych jonów."
+            },
+            {
+                subject: "fizjo3",
+                cat: "Gospodarka Wapniowo-Fosforanowa",
+                q: "W jaki sposób parathormon (PTH) oddziałuje na jelita w ramach regulacji gospodarki wapniowo-fosforanowej?",
+                opts: ["Bezpośrednio zwiększa bierną dyfuzję fosforanów w świetle jelita", "Działa pośrednio poprzez zwiększenie syntezy kalcytriolu", "Bezpośrednio hamuje aktywne wchłanianie wapnia przez enterocyty", "Działa pośrednio poprzez pobudzenie wydzielania kalcytoniny z tarczycy"],
+                corr: 1,
+                exp: "Parathormon (PTH) nie działa bezpośrednio na enterocyty – zwiększa wchłanianie jelitowe wapnia i fosforanów pośrednio, pobudzając w nerkach syntezę aktywnego kalcytriolu."
+            },
+            {
+                subject: "fizjo3",
+                cat: "Gospodarka Wapniowo-Fosforanowa",
+                q: "Jaką rolę względem parathormonu (PTH) pełni kalcytonina (CT) i co dodatkowo reguluje wydzielanie PTH?",
+                opts: ["CT działa synergistycznie z PTH, a wydzielanie PTH jest pobudzane przez kalcytriol", "CT jest fizjologicznym antagonistą PTH, a wydzielanie PTH regulują fosforany i hamuje kalcytriol", "CT hamuje syntezę kalcytriolu, a wydzielanie PTH jest regulowane wyłącznie przez TSH", "CT jest fizjologicznym antagonistą PTH, a wydzielanie PTH jest stymulowane przez kalcytriol"],
+                corr: 1,
+                exp: "Kalcytonina (CT) jest fizjologicznym antagonistą PTH (obniża poziom Ca²⁺ we krwi), natomiast wydzielanie PTH jest dodatkowo regulowane przez poziom fosforanów i hamowane przez kalcytriol."
+            },
+            {
+                subject: "fizjo3",
+                cat: "Trzustka i Insulina",
+                q: "Jak nazywają się struktury tworzące część wewnątrzwydzielniczą trzustki rozmieszczone w miąższu gruczołu?",
+                opts: ["Pęcherzyki wydzielnicze trzustki", "Wyspy trzustkowe (Langerhansa)", "Komórki okołopęcherzykowe C", "Kanaliki proksymalne trzustki"],
+                corr: 1,
+                exp: "Część wewnątrzwydzielniczą trzustki tworzą rozsiane w miąższu gruczołu wyspy trzustkowe (wyspy Langerhansa), zbudowane z komórek A, B, D oraz F (PP)."
             },
             // ========================================================
             // PRZEDMIOT 5: PEDAGOGIKA (45 PYTAŃ)
