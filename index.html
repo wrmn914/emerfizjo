@@ -242,7 +242,7 @@
             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4), 0 0 15px rgba(199, 168, 97, 0.15);
         }
 
-        .subject-card.selected-bm, .subject-card.selected-brc, .subject-card.selected-fizjo, .subject-card.selected-fizjo2, .subject-card.selected-fizjo3, .subject-card.selected-fizjo3_awaryjne, .subject-card.selected-fizjo4, .subject-card.selected-ped, .subject-card.selected-biofizyka {
+        .subject-card.selected-bm, .subject-card.selected-brc, .subject-card.selected-fizjo, .subject-card.selected-fizjo2, .subject-card.selected-fizjo3, .subject-card.selected-fizjo3_awaryjne, .subject-card.selected-fizjo4, .subject-card.selected-ped, .subject-card.selected-biofizyka, .subject-card.selected-biofizyka_przeciek {
             border: 1.5px solid var(--accent-gold);
             background: linear-gradient(135deg, var(--bg-secondary), var(--bg-tertiary));
             box-shadow: 0 0 20px rgba(199, 168, 97, 0.15);
@@ -674,7 +674,7 @@
                     </button>
                     <button id="navBankBtn" class="nav-btn" onclick="showSection('bank')">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
-                        <span id="navBankSpan">Baza Pytań (489)</span>
+                        <span id="navBankSpan">Baza Pytań (603)</span>
                     </button>
                     <button class="theme-toggle" onclick="toggleTheme()" title="Przełącz motyw">🌙</button>
                 </div>
@@ -754,6 +754,13 @@
                     <div class="subject-title">Biofizyka</div>
                     <div class="subject-desc">Biofizyka komórki i zjawiska elektryczne, układ mięśniowy, oddechowy, termodynamika i termoregulacja, ciśnienia skrajne oraz układ krążenia.</div>
                     <span class="subject-badge">75 Pytań • I Rok Fizjoterapii</span>
+                </div>
+
+                <div class="subject-card" id="subjCardBiofizykaPrzeciek" onclick="selectSubject('biofizyka_przeciek')">
+                    <div class="subject-icon">🔥</div>
+                    <div class="subject-title">biofizyka przeciek (!)</div>
+                    <div class="subject-desc">Zestaw egzaminacyjny (przeciek): układ oddechowy, krążenia, mięśniowy, termodynamika, ciśnienia skrajne, biofizyka komórki oraz promieniowanie optyczne.</div>
+                    <span class="subject-badge">39 Pytań • I Rok Fizjoterapii</span>
                 </div>
             </div>
 
@@ -892,6 +899,7 @@
                     <button class="btn btn-secondary" id="flashSubjBRC" onclick="setFlashSubject('brc')">Biol. Rozwój Człowieka (75)</button>
                     <button class="btn btn-secondary" id="flashSubjPed" onclick="setFlashSubject('ped')">Pedagogika (45)</button>
                     <button class="btn btn-secondary" id="flashSubjBiofizyka" onclick="setFlashSubject('biofizyka')">Biofizyka (75)</button>
+                    <button class="btn btn-secondary" id="flashSubjBiofizykaPrzeciek" onclick="setFlashSubject('biofizyka_przeciek')">biofizyka przeciek (!) (39)</button>
                 </div>
 
                 <div class="flashcard-box" id="flashCardBox" onclick="flipFlashCard()">
@@ -937,6 +945,7 @@
                     <button class="btn btn-secondary" id="bankSubjBRC" onclick="setBankFilter('brc')">Biol. Rozwój Człowieka (75)</button>
                     <button class="btn btn-secondary" id="bankSubjPed" onclick="setBankFilter('ped')">Pedagogika (45)</button>
                     <button class="btn btn-secondary" id="bankSubjBiofizyka" onclick="setBankFilter('biofizyka')">Biofizyka (75)</button>
+                    <button class="btn btn-secondary" id="bankSubjBiofizykaPrzeciek" onclick="setBankFilter('biofizyka_przeciek')">biofizyka przeciek (!) (39)</button>
                 </div>
 
                 <input type="text" id="bankSearchInput" class="search-bar" placeholder="🔍 Szukaj frazy w pytaniach, opcjach lub wyjaśnieniami..." oninput="filterBank()">
@@ -955,6 +964,49 @@
 
     <script>
         const rawQuestionBank = [
+            // ========================================================
+            // PRZEDMIOT 10: BIOFIZYKA PRZECIEK (!) (39 PYTAŃ)
+            // ========================================================
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu oddechowego", "q": "Koszt tlenowy oddychania:", "opts": ["określa ilość tlenu zużywanego przez mięśnie oddechowe na wykonanie pracy wentylacyjnej", "wzrasta znacząco przy hiperwentylacji oraz w chorobach przebiegających ze wzrostem oporów dróg oddechowych", "u zdrowego człowieka w spoczynku stanowi znikomy ułamek całkowitego zużycia tlenu przez organizm", "wszystkie prawidłowe"], "corr": 3, "exp": "Koszt tlenowy oddychania określa zużycie O₂ przez mięśnie oddechowe podczas pracy wentylacyjnej; w spoczynku jest minimalny, lecz gwałtownie rośnie przy hiperwentylacji i wzroście oporów dróg oddechowych."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu oddechowego", "q": "Wymiana gazów pomiędzy powietrzem pęcherzykowym a krwią zachodzi na drodze:", "opts": ["osmozy", "dyfuzji", "transportu aktywnego", "filtracji ciśnieniowej"], "corr": 1, "exp": "Wymiana gazowa w pęcherzykach płucnych odbywa się biernie na drodze dyfuzji zgodnie z gradientem ciśnień parcjalnych gazów."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu mięśniowego", "q": "Część pracy włożonej w rozciągnięcie mięśnia powoduje:", "opts": ["natychmiastową syntezę dodatkowej puli ATP w mitochondriach", "powstanie ciepła przez pokonywanie oporów lepkościowych", "trwałe wydłużenie sarkomerów bez możliwości powrotu do długości spoczynkowej", "obniżenie temperatury lokalnej tkanki mięśniowej"], "corr": 1, "exp": "Tkanka mięśniowa wykazuje właściwości lepkosprężyste, dlatego część energii mechanicznej włożonej w rozciągnięcie rozprasza się jako ciepło na pokonanie wewnętrznych oporów lepkościowych."},
+            {"subject": "biofizyka_przeciek", "cat": "Termodynamika i termoregulacja", "q": "W pierwszym stopniu wychłodzenia organizmu obserwuje się:", "opts": ["drżenie, zimne ręce i stopy, ból z zimna", "utratę przytomności, brak odruchów i znaczne zwolnienie akcji serca", "zatrzymanie krążenia oraz sztywność mięśniową przypominającą stężenie pośmiertne", "apatię, zanik dreszczy oraz paradoksalne uczucie gorąca"], "corr": 0, "exp": "W łagodnej hipotermii (I stopień wychłodzenia) dominują mechanizmy obronne termogenezy drżeniowej oraz obwodowy skurcz naczyń objawiający się zimnymi kończynami i bólem z zimna."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu krążenia", "q": "Średnie szybkości przepływu krwi spełniają warunek:", "opts": ["v_kapilara > v_żyła > v_tętnice", "v_żyła > v_tętnice > v_kapilara", "v_tętnice > v_żyła > v_kapilara", "v_tętnice > v_kapilara > v_żyła"], "corr": 2, "exp": "Zgodnie z prawem ciągłości strumienia prędkość liniowa krwi jest odwrotnie proporcjonalna do sumarycznego przekroju poprzecznego naczyń, dlatego jest największa w tętnicach, mniejsza w żyłach, a najmniejsza w kapilarach."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu oddechowego", "q": "Praca wykonywana przez układ oddechowy wiąże się z wprowadzeniem w ruch:", "opts": ["samej klatki piersiowej i przepony", "wyłącznie pęcherzyków płucnych oraz opłucnej", "wszystkie wymienione", "jedynie powietrza znajdującego się w przestrzeni martwej"], "corr": 2, "exp": "Praca oddychania obejmuje pokonanie oporów sprężystych i niesprężystych związanych z ruchem klatki piersiowej, przepony, płuc i opłucnej oraz słupa powietrza w drogach oddechowych."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu krążenia", "q": "Ruch krwi wywołany jest:", "opts": ["wyłącznie skurczami mięśni szkieletowych kończyn dolnych", "różnicą ciśnień pomiędzy układem tętniczym i żylnym podtrzymywaną pracą serca", "ujemnym ciśnieniem w jamie brzusznej podczas wdechu", "różnicą stężeń tlenu pomiędzy krwią tętniczą a żylną"], "corr": 1, "exp": "Podstawową siłą napędową przepływu krwi w układzie krążenia jest gradient ciśnienia hydrostatycznego generowany i podtrzymywany przez pracę serca."},
+            {"subject": "biofizyka_przeciek", "cat": "Promieniowanie optyczne", "q": "Działanie promieniowania UV na organizm ma charakter:", "opts": ["jonizujący", "mechaniczny", "fotochemiczny", "czysto termiczny"], "corr": 2, "exp": "Promieniowanie ultrafioletowe (UV) należy do promieniowania niejonizującego i wywołuje w tkankach przede wszystkim reakcje fotochemiczne (np. syntezę witaminy D₃, rumień, produkcję melaniny)."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu krążenia", "q": "Wskaż zdanie prawidłowo opisujące falę tętna:", "opts": ["jej prędkość rozchodzenia się jest identyczna z liniową prędkością przepływu krwi", "określona jest przez właściwości mechaniczne ścian naczynia", "powstaje wyłącznie w naczyniach włosowatych na skutek oporu obwodowego", "zanika całkowicie w dużych tętnicach sprężystych"], "corr": 1, "exp": "Fala tętna to fala odkształcenia sprężystego ścian tętnic rozchodząca się znacznie szybciej niż sama krew; jej prędkość zależy od sztywności i właściwości mechanicznych ściany naczynia."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu mięśniowego", "q": "Siła mięśnia zależy od:", "opts": ["długości kości, do której przyczepione jest ścięgno", "ilości jednostek motorycznych wciąganych do skurczu", "grubości osłonki mielinowej aksonów ruchowych", "wyłącznie stężenia jonów sodu w przestrzeni zewnątrzkomórkowej"], "corr": 1, "exp": "Regulacja siły skurczu mięśnia szkieletowego odbywa się poprzez rekrutację odpowiedniej liczby jednostek motorycznych oraz sumowanie częstotliwościowe pobudzeń."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu mięśniowego", "q": "Podczas relaksacji naprężenia następuje:", "opts": ["gwałtowny wzrost napięcia spoczynkowego", "spadek siły wywieranej przez mięsień", "samoistne skrócenie mięśnia do długości początkowej", "zablokowanie przewodnictwa nerwowo-mięśniowego"], "corr": 1, "exp": "Relaksacja naprężenia polega na stopniowym, wykładniczym spadku siły (naprężenia) w mięśniu utrzymywanym na stałej, rozciągniętej długości."},
+            {"subject": "biofizyka_przeciek", "cat": "Promieniowanie optyczne", "q": "Długotrwała ekspozycja na promieniowanie podczerwone powoduje:", "opts": ["wyłącznie poprawę ukrwienia siatkówki bez skutków ubocznych", "zapalenie brzegów powiek", "stany zapalne tęczówek oraz wysuszenie powiek", "wszystkie wymienione (zapalenie brzegów powiek, stany zapalne tęczówek, wysuszenie powiek)"], "corr": 3, "exp": "Długotrwałe działanie promieniowania podczerwonego (IR) na niechronione oko prowadzi do termicznego uszkodzenia przedniego odcinka gałki ocznej, wywołując wysuszenie oraz stany zapalne powiek i tęczówek."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka komórki i zjawiska elektryczne", "q": "W komórkach mięśniowych występują kanały transportu ułatwionego dla: I – Na⁺, II – K⁺, III – Ca²⁺, IV – Cl⁻:", "opts": ["I, II", "I, II, III", "II, III, IV", "I, III, IV"], "corr": 1, "exp": "W błonach komórek mięśniowych kluczową rolę w generowaniu potencjału i sprzężeniu elektromechanicznym pełnią kanały jonowe dla kationów Na⁺, K⁺ oraz Ca²⁺."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu mięśniowego", "q": "Źródłem energii skurczu mięśnia jest:", "opts": ["hydroliza adenozynotrifosforanu (ATP)", "resynteza ATP z fosfokreatyny", "glikoliza beztlenowa oraz fosforylacja oksydacyjna", "wszystkie wymienione"], "corr": 3, "exp": "Bezpośrednim źródłem energii dla mostków miozynowych jest hydroliza ATP, natomiast fosfokreatyna, glikoliza beztlenowa i fosforylacja oksydacyjna zapewniają jego ciągłą resyntezę."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka komórki i zjawiska elektryczne", "q": "Przewodność elektryczna:", "opts": ["zależy od uwodnienia oraz zawartości elektrolitów w danej tkance", "jest znacznie większa w mięśniach i krwi niż w tkance tłuszczowej czy kościach", "wykazuje anizotropię w tkance mięśniowej (jest większa wzdłuż włókien niż w poprzek)", "wszystkie wymienione"], "corr": 3, "exp": "Konduktywność tkanek biologicznych zależy od zawartości wody i swobodnych jonów, jest najwyższa dla płynów ustrojowych i mięśni, a w mięśniach jest wyraźnie większa wzdłuż przebiegu włókien."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu krążenia", "q": "W układzie krążenia przepływ burzliwy krwi ma miejsce w:", "opts": ["naczyniach włosowatych podczas wymiany gazowej", "żyłach głównych podczas rozkurczu przedsionków", "aorcie w momencie otwarcia zastawek", "tętniczkach przedwłośniczkowych (arteriolach)"], "corr": 2, "exp": "W prawidłowych warunkach przepływ w większości naczyń jest laminarny, natomiast przepływ burzliwy (turbulentny) pojawia się okresowo w aorcie w fazie szybkiego wyrzutu krwi po otwarciu zastawek."},
+            {"subject": "biofizyka_przeciek", "cat": "Termodynamika i termoregulacja", "q": "Największą pojemność cieplną ma:", "opts": ["tkanka kostna", "woda", "tkanka tłuszczowa", "powietrze"], "corr": 1, "exp": "Woda posiada niezwykle wysokie ciepło właściwe (ok. 4186 J/(kg·K)), co czyni ją głównym stabilizatorem termicznym organizmu człowieka."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka komórki i zjawiska elektryczne", "q": "Wskaż prawidłowe zdanie:", "opts": ["dyfuzja prosta wymaga bezpośredniego nakładu energii z rozpadu ATP", "transport aktywny odbywa się przeciwnie do gradientu stężeń", "osmoza polega na przemieszczaniu się cząsteczek białek przez błonę półprzepuszczalną", "kanały jonowe są otwarte stale i nie podlegają bramkowaniu"], "corr": 1, "exp": "Transport aktywny przenosi substancje wbrew gradientowi stężeń (lub elektrochemicznemu), dlatego wymaga dostarczenia energii metabolicznej z hydrolizy ATP."},
+            {"subject": "biofizyka_przeciek", "cat": "Promieniowanie optyczne", "q": "Skutki działania promieniowania optycznego na organizm ludzki zależą od:", "opts": ["długości fali promieniowania (widma)", "czasu ekspozycji oraz gęstości mocy promieniowania", "właściwości optycznych i głębokości penetracji w danej tkance", "wszystkie wymienione"], "corr": 3, "exp": "Efekt biologiczny promieniowania optycznego (UV, VIS, IR) jest wypadkową energii fotonów (długości fali), dawki energii (gęstość mocy × czas) oraz współczynników odbicia, rozpraszania i absorpcji w tkance."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka komórki i zjawiska elektryczne", "q": "Błona komórkowa neuronu jest nieprzepuszczalna dla jonów:", "opts": ["jonów potasu (K⁺)", "jonów sodu (Na⁺)", "anionów białkowych", "jonów chlorkowych (Cl⁻)"], "corr": 2, "exp": "Duże aniony białkowe (A⁻) uwięzione wewnątrz komórki nie przenikają przez błonę plazmatyczną, co współtworzy równowagę Donnana i ujemny potencjał spoczynkowy."},
+            {"subject": "biofizyka_przeciek", "cat": "Termodynamika i termoregulacja", "q": "Jedynym sposobem wymiany ciepła nie wymagającym istnienia różnicy temperatur pomiędzy parującą cieczą a otoczeniem jest:", "opts": ["przewodzenie (kondukcja)", "konwekcja", "promieniowanie", "parowanie (ewaporacja)"], "corr": 3, "exp": "Parowanie (ewaporacja) odbiera ciepło utajone parowania nawet wtedy, gdy temperatura otoczenia jest równa lub wyższa od temperatury skóry."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu mięśniowego", "q": "Składowa bierna siły mięśnia związana jest z elastycznymi i lepkimi elementami strukturalnymi:", "opts": ["mostki poprzeczne aktyny i miozyny", "elementy tkanki łącznej (np. namięsna, omięsna, śródmięsna, ścięgna)", "kanaliki poprzeczne T oraz siateczka sarkoplazmatyczna", "płytka nerwowo-mięśniowa"], "corr": 1, "exp": "Składowa bierna siły pojawia się podczas biernego rozciągania mięśnia i wynika z napięcia struktur sprężystych, głównie białka tytyny oraz elementów tkanki łącznej (śródmięsnej, omięsnej, namięsnej i ścięgien)."},
+            {"subject": "biofizyka_przeciek", "cat": "Ciśnienia skrajne", "q": "Za chorobę dekompresyjną odpowiada:", "opts": ["dwutlenek węgla", "azot", "tlenek węgla", "para wodna"], "corr": 1, "exp": "Podczas szybkiego wynurzania (spadku ciśnienia otoczenia) rozpuszczony pod wysokim ciśnieniem w tkankach azot gwałtownie uwalnia się w postaci pęcherzyków gazu, blokując naczynia krwionośne."},
+            {"subject": "biofizyka_przeciek", "cat": "Termodynamika i termoregulacja", "q": "Sposoby wymiany energii pomiędzy obiektami w przyrodzie są:", "opts": ["temperatura i entropia", "ciepło i praca", "masa i pęd", "ciśnienie i objętość"], "corr": 1, "exp": "Zgodnie z pierwszą zasadą termodynamiki zmiana energii wewnętrznej układu może zajść wyłącznie na dwa sposoby: na drodze wykonania pracy lub wymiany ciepła."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu oddechowego", "q": "W drugiej fazie deflacji płuca nie zapadają się ponieważ:", "opts": ["wzrasta napięcie powierzchniowe surfaktantów", "w jamie opłucnej pojawia się wysokie ciśnienie dodatnie", "mięśnie wdechowe ulegają nagłemu skurczowi tężcowemu", "spada stężenie azotu w powietrzu pęcherzykowym"], "corr": 0, "exp": "Zgodnie z kluczem testowym: obecność surfaktantu oraz utrzymujące się ujemne ciśnienie w jamie opłucnowej zapobiegają całkowitemu zapadnięciu się pęcherzyków płucnych pod koniec wydechu."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu mięśniowego", "q": "Podczas zjawiska opóźnienia wydłużenia:", "opts": ["długość mięśnia maleje skokowo", "długość mięśnia zaczyna rosnąć początkowo wolno, a wraz z upływem czasu szybciej", "napięcie mięśnia spada do zera przy stałej długości", "nie dochodzi do żadnych zmian geometrycznych włókna"], "corr": 1, "exp": "Opóźnienie wydłużenia (pełzanie / creep) polega na tym, że pod wpływem stałej siły rozciągającej długość mięśnia rośnie początkowo wolno, a następnie szybciej."},
+            {"subject": "biofizyka_przeciek", "cat": "Ciśnienia skrajne", "q": "Zaznacz prawidłowe stwierdzenie dotyczące stężenia tlenu w powietrzu wynoszącego 8–13%:", "opts": ["prowadzi do głębokiego niedotlenienia organizmu (hipoksji)", "powoduje zaburzenia świadomości, oceny sytuacji oraz koordynacji ruchowej", "stanowi bezpośrednie zagrożenie dla życia przy dłuższej ekspozycji", "wszystkie wymienione"], "corr": 3, "exp": "Stężenie tlenu rzędu 8–13% (strefa niepełnej kompensacji / zaburzeń krytycznych) wywołuje ciężką hipoksję, zaburzenia neurologiczne, utratę koordynacji i zagrożenie życia."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu mięśniowego", "q": "Uporządkuj we właściwej kolejności: A – sprzężenie elektromechaniczne, B – pobudzenie włókna, C – skurcz miofibryli, D – powstanie potencjału:", "opts": ["A – B – C – D", "B – D – A – C", "D – B – A – C", "B – A – D – C"], "corr": 1, "exp": "Prawidłowa sekwencja skurczu mięśnia: pobudzenie włókna (B) → powstanie potencjału czynnościowego (D) → sprzężenie elektromechaniczne i uwolnienie Ca²⁺ (A) → skurcz miofibryli (C)."},
+            {"subject": "biofizyka_przeciek", "cat": "Termodynamika i termoregulacja", "q": "Konsekwencją odniesienia pierwszej zasady termodynamiki do metabolizmu ludzkiego jest:", "opts": ["zasada zachowania energii w organizmie (bilans energetyczny)", "możliwość przeliczenia energii chemicznej pokarmu na pracę mechaniczną i ciepło", "fakt, że organizm nie może wytwarzać energii z niczego, a jedynie przekształcać jej formy", "wszystkie poprawne"], "corr": 3, "exp": "Organizm ludzki jako układ termodynamiczny podlega zasadzie zachowania energii: energia chemiczna zawarta w pożywieniu jest zamieniana na pracę użyteczną, ciepło oraz magazynowana."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu mięśniowego", "q": "Włókienko mięśniowe spełnia zasadę „wszystko albo nic”, co oznacza, że:", "opts": ["cały mięsień szkieletowy kurczy się zawsze z maksymalną siłą", "pobudzenie bodźcem ponadprogowym prowadzi zawsze do takiego samego skurczu włókna", "bodziec podprogowy wywołuje skurcz o połowie maksymalnej amplitudy", "siła skurczu pojedynczego włókna rośnie liniowo wraz ze wzrostem siły bodźca"], "corr": 1, "exp": "Zgodnie z prawem „wszystko albo nic” pojedyncze włókno mięśniowe nie reaguje na bodziec podprogowy, natomiast każdy bodziec progowy i ponadprogowy wywołuje maksymalny dla tego włókna skurcz."},
+            {"subject": "biofizyka_przeciek", "cat": "Promieniowanie optyczne", "q": "Zabiegi, podczas których należy zalecić pacjentowi założenie specjalnych okularów ochronnych, to:", "opts": ["magnetoterapia, ultradźwięki, jonoforeza", "laser, lampa UV, lampa IR", "krioterapia miejscowa, kąpiel wirowa, masaż podwodny", "prądy TENS, elektrostymulacja, diadynamik"], "corr": 1, "exp": "Zabiegi z zakresu fototerapii i laseroterapii (laser, promieniowanie nadfioletowe UV, podczerwone IR) wymagają bezwzględnej ochrony narządu wzroku specjalnymi okularami."},
+            {"subject": "biofizyka_przeciek", "cat": "Termodynamika i termoregulacja", "q": "Jednostką ilości ciepła jest:", "opts": ["kelwin (K)", "wat (W)", "dżul (J)", "paskal (Pa)"], "corr": 2, "exp": "Ciepło jest formą przekazywania energii, dlatego jego jednostką w układzie SI jest dżul (J)."},
+            {"subject": "biofizyka_przeciek", "cat": "Ciśnienia skrajne", "q": "Wskaż prawidłowe stwierdzenie. Wraz ze wzrostem wysokości:", "opts": ["maleje ciśnienie atmosferyczne", "maleje ciśnienie parcjalne tlenu w powietrzu wdychanym", "obniża się temperatura wrzenia wody", "wszystkie poprawne"], "corr": 3, "exp": "Wraz ze wzrostem wysokości n.p.m. spada ciśnienie barometryczne, co skutkuje spadkiem ciśnienia parcjalnego O₂ oraz obniżeniem temperatury wrzenia cieczy."},
+            {"subject": "biofizyka_przeciek", "cat": "Termodynamika i termoregulacja", "q": "Energia wewnętrzna danego obiektu jest równa:", "opts": ["wyłącznie energii kinetycznej ruchu postępowego całego ciała", "sumie wszystkich energii wszystkich cząsteczek układu", "iloczynowi masy ciała i przyspieszenia ziemskiego", "ilości ciepła oddanego do otoczenia podczas stygnięcia"], "corr": 1, "exp": "Energia wewnętrzna (U) stanowi sumę energii kinetycznych ruchu cieplnego oraz energii potencjalnych oddziaływań wszystkich cząsteczek tworzących dany układ."},
+            {"subject": "biofizyka_przeciek", "cat": "Termodynamika i termoregulacja", "q": "Największą pojemność cieplną ma (pytanie 35 z bazy – mechanizmy wymiany ciepła):", "opts": ["konwekcja, promieniowanie, przewodzenie, parowanie", "osmoza, dyfuzja, filtracja, wchłanianie", "refleksja, refrakcja, dyfrakcja, polaryzacja", "izotermia, izobaria, izochoria, adiabata"], "corr": 0, "exp": "Cztery podstawowe mechanizmy wymiany ciepła między organizmem a otoczeniem to przewodzenie (kondukcja), konwekcja, promieniowanie (radiacja) oraz parowanie (ewaporacja)."},
+            {"subject": "biofizyka_przeciek", "cat": "Termodynamika i termoregulacja", "q": "Hipertermia miejscowa polegająca na podwyższeniu temperatury od 41 do 45°C stosowana jest w celu:", "opts": ["wywołania trwałej martwicy włókien nerwowych", "obniżenia napięcia mięśniowego w miejscu bólu", "zahamowania miejscowego przepływu krwi i wywołania niedokrwienia", "zwiększenia lepkości mazi stawowej"], "corr": 1, "exp": "Umiarkowane przegrzanie miejscowe (od ok. 41°C) rozszerza naczynia krwionośne, przyspiesza metabolizm tkankowy, zmniejsza napięcie mięśniowe i działa przeciwbólowo."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu mięśniowego", "q": "Zjawisko histerezy naprężenie–odkształcenie mięśnia:", "opts": ["świadczy o lepkosprężystych właściwościach tkanki mięśniowej", "oznacza, że krzywa rozciągania nie pokrywa się z krzywą powrotu (relaksacji)", "wiąże się z rozpraszaniem części energii mechanicznej w postaci ciepła", "wszystkie"], "corr": 3, "exp": "Pętla histerezy naprężenie–odkształcenie jest typowa dla ciał lepkosprężystych: przebieg odkształcenia podczas obciążania różni się od powrotu podczas odciążania, a pole pętli odpowiada energii rozproszonej jako ciepło."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu krążenia", "q": "Konsekwencją prawa ciągłości strumienia i prawa Bernoulliego jest:", "opts": ["całkowite zatrzymanie przepływu krwi przed zwężeniem", "obniżenie prędkości przepływu krwi w miejscu osadzania się blaszki miażdżycowej", "wzrost ciśnienia hydrostatycznego bezpośrednio w najwęższym punkcie przewężenia", "brak wpływu przekroju naczynia na parametry hemodynamiczne"], "corr": 1, "exp": "Zgodnie z kluczem z Twojej bazy testowej (uwaga merytoryczna: fizycznie w zwężeniu prędkość rośnie, a ciśnienie spada, ale w teście obowiązuje dokładna odpowiedź z klucza)."},
+            {"subject": "biofizyka_przeciek", "cat": "Biofizyka układu oddechowego", "q": "Przy wydechu:", "opts": ["zwiększa się napięcie powierzchniowe warstwy powierzchniowej pęcherzyków płucnych", "objętość klatki piersiowej ulega maksymalnemu powiększeniu", "ciśnienie wewnątrzpęcherzykowe staje się niższe od atmosferycznego", "przepona ulega silnemu skurczowi i obniża się w stronę jamy brzusznej"], "corr": 0, "exp": "Odpowiedź zgodna z kluczem z Twojej bazy (podczas wydechu objętość klatki piersiowej maleje, przepona rozluźnia się i unosi ku górze, a ciśnienie w pęcherzykach przewyższa atmosferyczne)."},
+
             // ========================================================
             // PRZEDMIOT 9: BIOFIZYKA (75 PYTAŃ)
             // ========================================================
@@ -4821,6 +4873,7 @@
             const cardBRC = document.getElementById('subjCardBRC');
             const cardPed = document.getElementById('subjCardPed');
             const cardBiofizyka = document.getElementById('subjCardBiofizyka');
+            const cardBiofizykaPrzeciek = document.getElementById('subjCardBiofizykaPrzeciek');
 
             cardFizjo.className = 'subject-card';
             cardFizjo2.className = 'subject-card';
@@ -4831,6 +4884,7 @@
             cardBRC.className = 'subject-card';
             cardPed.className = 'subject-card';
             cardBiofizyka.className = 'subject-card';
+            cardBiofizykaPrzeciek.className = 'subject-card';
 
             if (subj === 'fizjo') {
                 cardFizjo.classList.add('selected-fizjo');
@@ -4856,6 +4910,9 @@
             } else if (subj === 'ped') {
                 cardPed.classList.add('selected-ped');
                 document.getElementById('configSubTitle').innerText = "Dostosuj działy dla przedmiotu: Pedagogika – Historia wychowania i myśli pedagogicznej";
+            } else if (subj === 'biofizyka_przeciek') {
+                cardBiofizykaPrzeciek.classList.add('selected-biofizyka_przeciek');
+                document.getElementById('configSubTitle').innerText = "Dostosuj działy dla przedmiotu: biofizyka przeciek (!) (I Rok Fizjoterapii)";
             } else {
                 cardBiofizyka.classList.add('selected-biofizyka');
                 document.getElementById('configSubTitle').innerText = "Dostosuj działy dla przedmiotu: Biofizyka (I Rok Fizjoterapii)";
@@ -4987,6 +5044,7 @@
             if (q.subject === 'brc') subjPrefix = 'Biol. Rozwój Człowieka';
             if (q.subject === 'ped') subjPrefix = 'Pedagogika';
             if (q.subject === 'biofizyka') subjPrefix = 'Biofizyka';
+            if (q.subject === 'biofizyka_przeciek') subjPrefix = 'biofizyka przeciek (!)';
 
             document.getElementById('quizCatBadge').innerText = `${subjPrefix} • ${q.cat}`;
             document.getElementById('qCurrentNum').innerText = currentIdx + 1;
@@ -5053,6 +5111,7 @@
                     if (q.subject === 'brc') headerText = "Objaśnienie wg dr hab. M. Krzykały:";
                     if (q.subject === 'ped') headerText = "Wyjaśnienie ze skryptu (Pedagogika):";
                     if (q.subject === 'biofizyka') headerText = "Wyjaśnienie z wykładu (Biofizyka):";
+                    if (q.subject === 'biofizyka_przeciek') headerText = "Wyjaśnienie (biofizyka przeciek (!)):";
 
                     document.getElementById('expTitleHeader').innerText = headerText;
                     document.getElementById('qExplanationText').innerText = q.exp;
@@ -5144,7 +5203,9 @@
                 if (q.subject === 'brc') subjName = 'Biol. Rozwój Człowieka';
                 if (q.subject === 'ped') subjName = 'Pedagogika';
                 if (q.subject === 'biofizyka') subjName = 'Biofizyka';
+                if (q.subject === 'biofizyka_przeciek') subjName = 'biofizyka przeciek (!)';
                 if (q.subject === 'biofizyka') subjName = 'Biofizyka';
+                if (q.subject === 'biofizyka_przeciek') subjName = 'biofizyka przeciek (!)';
 
                 item.innerHTML = `
                     <div style="font-size: 0.75rem; font-weight: 800; color: var(--text-muted); margin-bottom: 4px;">Pytanie ${idx + 1} • ${subjName} • ${q.cat}</div>
@@ -5179,6 +5240,7 @@
             document.getElementById('flashSubjBRC').className = subj === 'brc' ? 'btn btn-primary' : 'btn btn-secondary';
             document.getElementById('flashSubjPed').className = subj === 'ped' ? 'btn btn-primary' : 'btn btn-secondary';
             document.getElementById('flashSubjBiofizyka').className = subj === 'biofizyka' ? 'btn btn-primary' : 'btn btn-secondary';
+            document.getElementById('flashSubjBiofizykaPrzeciek').className = subj === 'biofizyka_przeciek' ? 'btn btn-primary' : 'btn btn-secondary';
 
             renderFlashCard();
         }
@@ -5250,6 +5312,7 @@
             document.getElementById('bankSubjBRC').className = filter === 'brc' ? 'btn btn-primary' : 'btn btn-secondary';
             document.getElementById('bankSubjPed').className = filter === 'ped' ? 'btn btn-primary' : 'btn btn-secondary';
             document.getElementById('bankSubjBiofizyka').className = filter === 'biofizyka' ? 'btn btn-primary' : 'btn btn-secondary';
+            document.getElementById('bankSubjBiofizykaPrzeciek').className = filter === 'biofizyka_przeciek' ? 'btn btn-primary' : 'btn btn-secondary';
 
             filterBank();
         }
@@ -5290,6 +5353,7 @@
                 if (q.subject === 'brc') subjTag = 'Biol. Rozwój Człowieka';
                 if (q.subject === 'ped') subjTag = 'Pedagogika';
                 if (q.subject === 'biofizyka') subjTag = 'Biofizyka';
+                if (q.subject === 'biofizyka_przeciek') subjTag = 'biofizyka przeciek (!)';
 
                 card.innerHTML = `
                     <div style="font-size: 0.72rem; font-weight: 800; color: var(--accent-teal); margin-bottom: 4px;">Pytanie ${idx + 1} • ${subjTag} • ${q.cat}</div>
